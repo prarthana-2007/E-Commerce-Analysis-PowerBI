@@ -14,11 +14,12 @@ It highlights key metrics such as sales, profit, customer demographics, payment 
   - Payment mode distribution
   - Return reasons breakdown
   - Regional customer distribution
+  - Slicer filters for interactive analysis
+  - Treemap for hierarchical category insights
 
 ## Files Included
 - `EcommerceAnalysis.pbix` → Power BI project file
 - `Dataset.csv` → Source data (if shareable)
-- `screenshots/` → Dashboard preview images
 - `README.md` → Documentation
 
 ## How to Use
@@ -26,32 +27,15 @@ It highlights key metrics such as sales, profit, customer demographics, payment 
 2. Open it in **Power BI Desktop**.
 3. Explore the interactive dashboard using filters and visuals.
 
-## Screenshots
-
-### Dashboard Overview
-![Dashboard Overview](screenshots/dashboard_overview.png)
-
-### KPI Summary
-![KPI Summary](screenshots/kpi_summary.png)
-
-### Sales Trend
-![Sales Trend](screenshots/sales_trend.png)
-
-### Category Analysis
-![Category Analysis](screenshots/category_analysis.png)
-
-### Customer Age Distribution
-![Customer Age Distribution](screenshots/customer_age_distribution.png)
-
-### Return Reasons
-![Return Reasons](screenshots/return_reasons.png)
-
-### Slicer Filter
-![Slicer Filter](screenshots/slicer_filter.png)
-
-### Treemap Analysis
-![Treemap Analysis](screenshots/treemap_analysis.png)
-
+## Dashboard Highlights
+- **Dashboard Overview:** Complete view of KPIs and charts.
+- **KPI Summary:** Cards showing Sales, Profit, Orders, Returns, Customers, and Average Age.
+- **Sales Trend:** Line chart displaying sales growth over time.
+- **Category Analysis:** Bubble chart comparing categories like Beauty, Electronics, Fashion, etc.
+- **Customer Age Distribution:** Bar chart showing customer demographics.
+- **Return Reasons:** Pie chart showing reasons for product returns.
+- **Slicer Filter:** Interactive filters for region/category analysis.
+- **Treemap Analysis:** Hierarchical breakdown of sales and profit by category.
 
 ## Insights
 - **Sales peaked** during mid-year months, showing seasonal demand patterns.
